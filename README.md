@@ -2,8 +2,6 @@
 
 Personal portfolio showcasing real-world projects in Linux Administration, DevOps, Cloud Engineering (AWS), and Application Security.
 
-🌐 **Live Website:** [https://faizanahmed2008.github.io/Tech-Portfolio/](https://faizanahmed2008.github.io/Tech-Portfolio/)
-
 ---
 
 ## ⚡ Highlights & Key Features
